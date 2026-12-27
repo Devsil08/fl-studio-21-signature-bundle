@@ -62,3 +62,4 @@ Learn the keyboard shortcuts for the Playlist and Piano Roll before touching plu
 FL Studio is a trademark of Image-Line Software. FL Studio 21 Signature Bundle is published by Image-Line, and this page is an independent write-up. Feature availability and behavior can differ between releases, so check the official product pages for current details.
 
 <!-- m:62a93940ab -->
+
